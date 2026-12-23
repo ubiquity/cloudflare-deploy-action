@@ -39,7 +39,7 @@ else
 fi
 
 yarn install --ignore-scripts
-yarn add wrangler --ignore-scripts
+yarn add wrangler@4.20.3 --ignore-scripts
 
 output=$(yarn wrangler pages deploy "$STATICS_DIRECTORY" --project-name "$REPOSITORY_NAME" --branch "$CURRENT_BRANCH" --commit-dirty=true)
 output="${output//$'\n'/ }"
